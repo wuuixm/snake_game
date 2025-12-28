@@ -1,0 +1,14 @@
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+snake_game\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+snake_game\croutine.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+snake_game\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+snake_game\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

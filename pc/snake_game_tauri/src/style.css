@@ -1,0 +1,14 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+    user-select: none;
+    -webkit-user-select: none;
+
+    cursor: default;
+}
+
+.game-canvas {
+    image-rendering: pixelated;
+}

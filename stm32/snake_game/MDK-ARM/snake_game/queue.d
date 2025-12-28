@@ -1,0 +1,15 @@
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/queue.c
+snake_game\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+snake_game\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+snake_game\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+snake_game\queue.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+snake_game\queue.o: ../Core/Inc/FreeRTOSConfig.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+snake_game\queue.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/queue.h
